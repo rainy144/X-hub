@@ -1,0 +1,14 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "rainy144.x-hub",
+  "name": "X-hub",
+  "version": "v1.0.0",
+  "developer": "rainy144",
+  "description": "X-hub Geometry Dash mod built for Android.",
+  "dependencies": {
+    "geode.node-ids": ">=v1.23.3"
+  }
+}
